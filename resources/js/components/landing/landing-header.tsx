@@ -13,8 +13,12 @@ export default function LandingHeader() {
     return (
         <>
             <header
-                className="sticky top-0 z-50 backdrop-blur-md"
-                style={{ backgroundColor: 'rgba(255,255,255,0.9)', borderBottom: '1px solid #f3f4f6' }}
+                className="sticky top-0 z-50 backdrop-blur-xl"
+                style={{
+                    background: 'linear-gradient(to right, rgba(255,255,255,0.95), rgba(243,248,255,0.95))',
+                    borderBottom: '1px solid rgba(23,84,207,0.08)',
+                    boxShadow: '0 1px 12px rgba(23,84,207,0.06)',
+                }}
             >
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="relative flex items-center justify-between" style={{ height: 80 }}>
